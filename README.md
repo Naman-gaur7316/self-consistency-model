@@ -30,6 +30,10 @@ node index.js
 
 Or add an npm script in `package.json` and run `npm start`.
 
+## CodeRun Example
+
+Watch a short demo of the app here: [CodeRun example](coderun%20video/llm-got-latent-coderun.mp4)
+
 ## Project Structure
 
 - `data.js` — shared sample data or configuration used by the app

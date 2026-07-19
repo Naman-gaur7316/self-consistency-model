@@ -103,31 +103,3 @@ function formatMarkdown(content = "") {
     }),
   );
 }
-
-formatMarkdown(`Let's solve the expression step by step:
-
-Given:
-3 * 3 + 2 / 4 - 10 * 5
-
-**Order of operations (PEMDAS/BODMAS):**
-1. Parentheses/Brackets
-2. Exponents/Orders
-3. Multiplication and Division (from left to right)
-4. Addition and Subtraction (from left to right)
-
-**Step-by-step:**
-
-1. **Multiplication and Division:**
-   - 3 * 3 = 9
-   - 2 / 4 = 0.5
-   - 10 * 5 = 50
-
-Now substitute these values back:
-9 + 0.5 - 50
-
-2. **Addition and Subtraction:**
-   - 9 + 0.5 = 9.5
-   - 9.5 - 50 = -40.5
-
-**Final Answer:**
-**-40.5**`);

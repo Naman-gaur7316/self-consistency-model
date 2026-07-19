@@ -60,7 +60,7 @@ protein synthesis.\n' +
 
 export const models = [
     "GPT-4.1",
-  "Gemini 2.5 Flash Lite",
+  "Gemini 3.1 Flash Lite",
   "NVIDIA Nemotron Ultra",
 ]
 

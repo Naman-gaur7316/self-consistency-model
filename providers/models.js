@@ -75,7 +75,7 @@ export const getModelResponse = async (prompt) => {
 
   const providerCalls = [
     { name: "GPT-4.1", result: callGPT(prompt) },
-    { name: "Gemini 2.5 Flash Lite", result: callGemini(prompt) },
+    { name: "Gemini 3.1 Flash Lite", result: callGemini(prompt) },
     { name: "NVIDIA Nemotron Ultra", result: callOpenRouter(prompt) },
   ];
 
