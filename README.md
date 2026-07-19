@@ -1,4 +1,4 @@
-# llm test
+# LLM got latent
 
 The name of this cli app is LLM got latent. It's a simple llm orchestration app where user ask question and it's answered by multiple llms (I used 3 llms for now) and then those answers were judged by a Judge llm (I named the judge as LLM Raina for fun). Judge evaluates every answer and give scores and the llm which got highest scores will be the winner and then the model returns the winner answer with remarks and the scores acquired by the llm. This is the very basic explanantion of my small cli based app.
 
