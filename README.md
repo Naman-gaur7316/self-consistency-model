@@ -32,7 +32,7 @@ Or add an npm script in `package.json` and run `npm start`.
 
 ## CodeRun Example
 
-Watch a short demo of the app here: [CodeRun example](coderun%20video/llm-got-latent-coderun.mp4)
+Watch a short demo of the app here: [CodeRun example](https://drive.google.com/file/d/1Mmt2R3uRHuYNN5gX80ZaUkFQclzGijNb/view?usp=sharing)
 
 ## Project Structure
 
